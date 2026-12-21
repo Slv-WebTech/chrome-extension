@@ -43,7 +43,7 @@ Every new tab becomes a calm workspace: search, shortcuts, live weather with for
 
 ## Install (unpacked)
 
-Requirements: **Node.js ≥ 20.9** and **pnpm 10** (`npm i -g pnpm`).
+Requirements: **Node.js 22.24+ (22.x), 24.24+ (24.x) or 26.15.1+** and **pnpm 10** (`npm i -g pnpm`).
 
 ```bash
 git clone https://github.com/Slv-WebTech/chrome-extension.git
