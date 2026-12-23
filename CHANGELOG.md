@@ -2,6 +2,12 @@
 
 All notable changes are documented here. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Security
+- Updated `next` / `eslint-config-next` to 16.5.3, `sharp` to 0.35.6 and `postcss` to ^8.5.23, and refreshed `cross-spawn` and `minimatch` in the lockfile (`pnpm audit`: 50 findings to 0).
+- Raised the minimum Node.js version to 22.24.0 / 24.24.0 / 26.15.1; CI now resolves the latest 22.x release.
+
 ## [2.0.0] — 2026-11-23
 
 First production-ready release. One consolidated branch (`main`) replaces `master`, `Next.js` and `Next-new-version`.
